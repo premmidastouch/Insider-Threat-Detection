@@ -64,6 +64,8 @@ The dataset contains different types of organizational activity, including:
 * Psychological/personality-related information in some versions
 
 The raw activity logs are transformed into behavioral features suitable for machine learning.
+Dataset link : https://kilthub.cmu.edu/articles/dataset/Insider_Threat_Test_Dataset/12841247 
+use r6.2 data
 
 ### Dataset Processing
 
